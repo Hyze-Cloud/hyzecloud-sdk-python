@@ -255,6 +255,15 @@ git tag v0.1.1 && git push origin v0.1.1
 `release.yml` runs ruff + mypy + pytest + `check_api_routes.py`, builds the sdist and the wheel,
 and publishes to PyPI through **Trusted Publishing** (OIDC) — there is no API token stored anywhere.
 
+## Guides
+
+Step-by-step guides that end with the project online (Python):
+
+- [Host a FastAPI app 24/7](https://hyzecloud.com/en-us/guias/como-hospedar-api-python-fastapi?utm_source=pypi&utm_medium=readme&utm_campaign=guides)
+- [Host a Python Discord bot (discord.py) 24/7](https://hyzecloud.com/en-us/guias/como-hospedar-bot-discord-python?utm_source=pypi&utm_medium=readme&utm_campaign=guides)
+- [Python hosting in Brazil: what to look for](https://hyzecloud.com/en-us/guias/hospedagem-python-brasil?utm_source=pypi&utm_medium=readme&utm_campaign=guides)
+- [PythonAnywhere alternative](https://hyzecloud.com/en-us/guias/alternativa-pythonanywhere?utm_source=pypi&utm_medium=readme&utm_campaign=guides)
+
 ## Docs
 
 - [Hyze Cloud Docs](https://docs.hyzecloud.app)
